@@ -1,0 +1,7 @@
+{
+  "name": "email",
+  "private": true,
+  "scripts": {
+    "start": "node ../dist/email/src/main.js"
+  }
+}

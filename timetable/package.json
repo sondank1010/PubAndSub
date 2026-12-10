@@ -1,0 +1,7 @@
+{
+  "name": "timetable",
+  "private": true,
+  "scripts": {
+    "start": "node ../dist/timetable/src/main.js"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "tuition",
+  "private": true,
+  "scripts": {
+    "start": "node ../dist/tuition/src/main.js"
+  }
+}
